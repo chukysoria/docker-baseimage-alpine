@@ -4,17 +4,17 @@ ARG BUILD_FROM=alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee
 FROM ${BUILD_FROM} AS rootfs-stage
 
 ARG BUILD_ARCH=x86_64
-ARG BUILD_EXT_RELEASE=3.24
+ARG BUILD_EXT_RELEASE=3.25
 
 # environment
 ENV ROOTFS=/root-out
 ENV REL=v${BUILD_EXT_RELEASE}
 ENV MIRROR=http://dl-cdn.alpinelinux.org/alpine
 ENV PACKAGES=\
-alpine-baselayout=3.7.2-r1,\
+alpine-baselayout=3.8.0-r0,\
 alpine-keys=2.6-r0,\
 apk-tools=3.0.11-r0,\
-busybox=1.37.0-r32,\
+busybox=1.38.0-r9,\
 libc-utils
 
 # install packages
@@ -87,17 +87,17 @@ ENV PS1="$(whoami)@$(hostname):$(pwd)\\$ " \
 RUN \
   echo "**** install runtime packages ****" && \
   apk add --no-cache \
-    alpine-release=3.24.4-r0 \
-    bash=5.3.9-r1 \
+    alpine-release=3.25.0-r0 \
+    bash=5.3.9-r2 \
     ca-certificates=20261020-r0\
     catatonit=0.2.1-r0 \
-    coreutils=9.11-r0 \
+    coreutils=9.11-r3 \
     curl=8.23.0-r0 \
-    findutils=4.10.0-r1 \
+    findutils=4.11.0-r2 \
     jq=1.8.2-r0 \
     netcat-openbsd=1.234.1-r0 \
-    procps-ng=4.0.6-r0 \
-    shadow=4.20.4-r0 \
+    procps-ng=4.0.7-r2 \
+    shadow=4.20.4-r1 \
     tzdata=2026f-r0 \
   && \
   echo "**** create abc user and make our folders ****" && \
