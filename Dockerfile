@@ -13,7 +13,7 @@ ENV MIRROR=http://dl-cdn.alpinelinux.org/alpine
 ENV PACKAGES=\
 alpine-baselayout=3.8.0-r0,\
 alpine-keys=2.6-r0,\
-apk-tools=3.0.11-r0,\
+apk-tools=3.0.12-r0,\
 busybox=1.38.0-r9,\
 libc-utils
 
