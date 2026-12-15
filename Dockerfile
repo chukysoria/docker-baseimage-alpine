@@ -87,12 +87,12 @@ ENV PS1="$(whoami)@$(hostname):$(pwd)\\$ " \
 RUN \
   echo "**** install runtime packages ****" && \
   apk add --no-cache \
-    alpine-release=3.25.0-r0 \
+    alpine-release=3.25.1-r0 \
     bash=5.3.9-r2 \
     ca-certificates=20261020-r0\
     catatonit=0.2.1-r0 \
     coreutils=9.11-r3 \
-    curl=8.23.0-r0 \
+    curl=8.24.0-r0 \
     findutils=4.11.0-r2 \
     jq=1.8.2-r0 \
     netcat-openbsd=1.234.1-r0 \
