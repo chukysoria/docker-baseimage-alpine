@@ -14,7 +14,7 @@ ENV PACKAGES=\
 alpine-baselayout=3.8.0-r0,\
 alpine-keys=2.6-r0,\
 apk-tools=3.0.12-r0,\
-busybox=1.38.0-r9,\
+busybox>=1.38.0-r9,\
 libc-utils
 
 # install packages
@@ -97,7 +97,7 @@ RUN \
     jq=1.8.2-r0 \
     netcat-openbsd=1.234.1-r0 \
     procps-ng=4.0.7-r2 \
-    shadow=4.20.4-r1 \
+    "shadow>=4.20.4-r1" \
     tzdata=2026f-r0 \
   && \
   echo "**** create abc user and make our folders ****" && \
